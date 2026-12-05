@@ -19,7 +19,7 @@ A clean, responsive weather application that fetches real-time weather data for 
 ## 📸 Preview
 
 <!-- CHECK: add a real screenshot at this path -->
-![Weather App Preview](![alt text](image.png))
+(image.png)
 
 ---
 
